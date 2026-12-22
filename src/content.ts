@@ -44,3 +44,9 @@ export const previously = [
   { what: "Software Engineering Intern, Google", when: "2022" },
   { what: "B.S. Mechanical Engineering & Robotics, Carnegie Mellon University", when: "2024" },
 ];
+
+export const awards = [
+  { what: "ARCS Foundation Scholar, Seattle Chapter", when: "2026" },
+  { what: "University Honors, Carnegie Mellon University", when: "2024" },
+  { what: "Dean's List, College of Engineering, Carnegie Mellon University", when: "2020 – 2024" },
+];

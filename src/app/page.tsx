@@ -1,4 +1,4 @@
-import { profile, publications, research, previously } from "@/content";
+import { profile, publications, research, previously, awards } from "@/content";
 
 function Authors({ text }: { text: string }) {
   const me = text.startsWith("Lawrence Onyango") ? "Lawrence Onyango" : "L. Onyango";
@@ -38,6 +38,11 @@ export default function Home() {
       <h2>Current Research</h2>
       {research.map(r => (
         <p key={r.title}><span className="pub-title">{r.title}.</span> <span className="muted">{r.blurb}</span></p>
+      ))}
+
+      <h2>Awards</h2>
+      {awards.map(a => (
+        <div className="row" key={a.what}><span>{a.what}</span><span className="muted">{a.when}</span></div>
       ))}
 
       <h2>Previously</h2>
